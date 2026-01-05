@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CQForge.Abstractions/CQForge.Abstractions.csproj" />
+  <Project Path="CQForge.Console/CQForge.Console.csproj" />
+  <Project Path="CQForge.SourceGenerator/CQForge.SourceGenerator.csproj" />
+</Solution>
